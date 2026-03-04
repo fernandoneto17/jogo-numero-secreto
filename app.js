@@ -1,5 +1,5 @@
 let listaNumerosSorteados = [];
-let numeroLimite = 10;
+let numeroLimite = 50;
 let numeroSecreto = gerarNumeroRandom();
 let tentativas = 1;
 
@@ -27,7 +27,7 @@ function verificarChute() {
     }else {
         if(chute > numeroSecreto) {
             exibirTextoNaTela ('p', 'O número secreto é menor que o chute.');
-        }else {
+        }else { 
             exibirTextoNaTela('p', 'O número secreto é maior que o chute.');
         }
         tentativas++;
